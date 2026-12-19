@@ -9,7 +9,8 @@ that runs on its own.
 | # | Lesson | Concepts | Status |
 |---|--------|----------|--------|
 | 01 | [First agent with LangChain](01_first_agent_langchain/) | Tools, `@tool`, `create_agent`, the agent loop | ✅ Done |
-| 02 | _Next lesson_ | | ⏳ Planned |
+| 02 | [First agent with MCP](02_first_agent_with_mcp/) | MCP server, FastMCP, MCP client | ✅ Done |
+| 03 | _Next lesson_ | | ⏳ Planned |
 
 ## Repository layout
 

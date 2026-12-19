@@ -1,3 +1,6 @@
 langchain>=1.0
 langchain-anthropic>=1.0
+langchain-mcp-adapters>=0.3
+fastmcp>=3,<4
+mcp>=1.30,<2
 python-dotenv
