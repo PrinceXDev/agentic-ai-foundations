@@ -11,7 +11,8 @@ that runs on its own.
 | 01 | [First agent with LangChain](01_first_agent_langchain/) | Tools, `@tool`, `create_agent`, the agent loop | ✅ Done |
 | 02 | [First agent with MCP](02_first_agent_with_mcp/) | MCP server, FastMCP, MCP client | ✅ Done |
 | 03 | [Orchestrator and workers](03_orchestrator_and_workers/) | Manager agent, delegation, parallel workers | ✅ Done |
-| 04 | _Next lesson_ | | ⏳ Planned |
+| 04 | [Workers and sandboxes](04_workers_and_sandboxes/) | Sandbox per worker, workers asking the manager | ✅ Done |
+| 05 | _Next lesson_ | | ⏳ Planned |
 
 ## Repository layout
 
